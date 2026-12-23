@@ -45,11 +45,6 @@ Also: Model Evaluation (precision, recall, F1) · EDA · Applied Statistics · L
 - Deployed as a Streamlit web app with PDF file upload, session state management, and real-time responses — shipped as a fully functional user-facing product.
 - **Tools:** Python, OpenAI API, LLMs, RAG, ChromaDB, Streamlit
 
-## [Survey & Feedback Platform](https://github.com/RShruthiCS/survey-app) 
-- Building a full-stack survey app with role-based authentication, hashed passwords, CSRF protection and ownership-based access control.
-- Designed a 4-table PostgreSQL schema; developing one-submission-per-user validation and an analytics dashboard.
-- **Tools** Python, Flask, PostgreSQL, Chart.js
-
 ### [Telco Customer Churn Analysis](https://github.com/RShruthiCS/telco-customer-churn-analysis)
 - Analyzed a telecom customer dataset in **PostgreSQL** and built an interactive **Tableau** dashboard to find what drives customers to cancel.
 - **Key finding:** _e.g. month-to-month customers churned at X% vs Y% on annual contracts_
